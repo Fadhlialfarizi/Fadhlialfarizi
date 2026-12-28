@@ -1,33 +1,25 @@
-﻿<div align="center">
-  <img src="./banner.svg" width="100%" alt="Muhamad Fadhli Alfarizi" />
-</div>
+﻿# Muhamad Fadhli Alfarizi
 
-<p align="center">
-  Statistics undergraduate at <strong>Universitas Padjadjaran</strong> focusing on statistical modeling, EDA, and quality control—combining analytical rigor with organizational leadership.
-</p>
+Statistics undergraduate at Universitas Padjadjaran focusing on data analysis, time-series modeling, and statistical process control.
 
-<p align="center">
-  <a href="https://fadhlialfarizi.github.io">
-    <img src="https://img.shields.io/badge/Visit%20Full%20Portfolio-385B0B?style=for-the-badge&logo=githubpages&logoColor=E7EA51" alt="Visit Full Portfolio" />
-  </a>
-  <a href="https://biastatistics.statistics.unpad.ac.id/?journal=biastatistics-special-issue&page=article&op=view&path%5B%5D=365">
-    <img src="https://img.shields.io/badge/Published%20Paper%20(2026)-E7EA51?style=for-the-badge&logo=googlescholar&logoColor=000000" alt="Published Paper" />
-  </a>
-  <a href="https://fadhlialfarizi.github.io/#achievements">
-    <img src="https://img.shields.io/badge/Data%20Analysis%20Specialization%20(MySkill)-385B0B?style=for-the-badge&logoColor=E7EA51" alt="Data Analysis Specialization — MySkill" />
-  </a>
-  <a href="https://www.linkedin.com/in/fadhlialfarizi">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=CAE8FF" alt="LinkedIn" />
-  </a>
-  <a href="mailto:alfarizifadhli20@gmail.com">
-    <img src="https://img.shields.io/badge/Email-CAE8FF?style=for-the-badge&logo=gmail&logoColor=385B0B" alt="Email" />
-  </a>
-</p>
+[Portfolio](https://fadhlialfarizi.github.io/) · [LinkedIn](https://www.linkedin.com/in/fadhlialfarizi) · [Email](mailto:alfarizifadhli20@gmail.com)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/R-385B0B?style=flat-square&logo=r&logoColor=F2FEFE" alt="R" />
-  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=E7EA51" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-385B0B?style=flat-square&logo=postgresql&logoColor=CAE8FF" alt="SQL" />
-  <img src="https://img.shields.io/badge/Microsoft%20Excel-000000?style=flat-square&logo=microsoftexcel&logoColor=E7EA51" alt="Microsoft Excel" />
-  <img src="https://img.shields.io/badge/HTML%20%7C%20CSS%20%7C%20JS-CAE8FF?style=flat-square&logo=javascript&logoColor=385B0B" alt="Web" />
-</p>
+---
+
+### Selected Projects
+
+| Project | Focus | Links |
+| :--- | :--- | :--- |
+| **World Currency Monitor** | Daily 30-day FX forecasting (6 model families, 60-origin rolling CV) and adaptive SPC across 150 currencies (523 business days). | [Live](https://fadhlialfarizi.github.io/world-currency-monitor/) · [Repo](https://github.com/Fadhlialfarizi/world-currency-monitor) |
+| **Jakarta Asset ROI** | Open-data spatial analysis (NJOP 2026, Moran's I, K-Means, flood events) and residential ROI calculator covering 267 kelurahan in DKI Jakarta. | [Live](https://fadhlialfarizi.github.io/jakarta-property-roi/) · [Repo](https://github.com/Fadhlialfarizi/jakarta-property-roi) |
+| **Rupiah SDR Observatory** | Cross-currency X̄ Control Chart study of 155 global currencies vs. IMF SDR across 61 months (Apr 2021 – Apr 2026). | [Live](https://fadhlialfarizi.github.io/rupiah-sdr-observatory/) · [Repo](https://github.com/Fadhlialfarizi/rupiah-sdr-observatory) |
+
+### Publications & Research
+
+- **SNSA V / *BIAStatistics Special Issue*, Vol. 6 No. 2 (2026)** — *Analisis Performa Rupiah Terhadap Mata Uang Global Menggunakan X̄ Control Chart* ([Journal](https://biastatistics.statistics.unpad.ac.id/?journal=biastatistics-special-issue&page=article&op=view&path%5B%5D=365))
+- **Seminar Nasional Statistika XIV (2026)** — First-author paper on IDR/USD out-of-control signal detection via ARIMA(0,1,3) with Drift and residual I-Chart ([Repo](https://github.com/Fadhlialfarizi/idr-usd-arima-control-chart))
+- **Statistical Quality Control (2025)** — Co-authored 107-page applied textbook covering 5 non-manufacturing cases and 6 chapters (Unpad)
+
+### Tools
+
+`R` · `Python` · `SQL` · `Microsoft Excel` · `LaTeX` · `HTML / CSS / JS`
