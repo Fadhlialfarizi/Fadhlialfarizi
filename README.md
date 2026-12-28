@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://muhamad-fadhli-alfarizi.github.io">
+  <a href="https://fadhlialfarizi.github.io">
     <img src="https://img.shields.io/badge/Visit%20Full%20Portfolio-385B0B?style=for-the-badge&logo=githubpages&logoColor=E7EA51" alt="Visit Full Portfolio" />
   </a>
   <a href="https://biastatistics.statistics.unpad.ac.id/?journal=biastatistics-special-issue&page=article&op=view&path%5B%5D=365">
     <img src="https://img.shields.io/badge/Published%20Paper%20(2026)-E7EA51?style=for-the-badge&logo=googlescholar&logoColor=000000" alt="Published Paper" />
   </a>
-  <a href="https://muhamad-fadhli-alfarizi.github.io/#achievements">
+  <a href="https://fadhlialfarizi.github.io/#achievements">
     <img src="https://img.shields.io/badge/Data%20Analysis%20Specialization%20(MySkill)-385B0B?style=for-the-badge&logoColor=E7EA51" alt="Data Analysis Specialization — MySkill" />
   </a>
   <a href="https://www.linkedin.com/in/fadhlialfarizi">
