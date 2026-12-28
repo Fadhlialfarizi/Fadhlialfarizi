@@ -8,17 +8,20 @@ Statistics undergraduate at Universitas Padjadjaran focusing on data analysis, t
 
 ### Selected Projects
 
-| Project | Focus | Links |
+| Project | Objective & Key Finding | Links |
 | :--- | :--- | :--- |
-| **World Currency Monitor** | Daily 30-day FX forecasting (6 model families, 60-origin rolling CV) and adaptive SPC across 150 currencies (523 business days). | [Live](https://fadhlialfarizi.github.io/world-currency-monitor/) · [Repo](https://github.com/Fadhlialfarizi/world-currency-monitor) |
-| **Jakarta Asset ROI** | Open-data spatial analysis (NJOP 2026, Moran's I, K-Means, flood events) and residential ROI calculator covering 267 kelurahan in DKI Jakarta. | [Live](https://fadhlialfarizi.github.io/jakarta-property-roi/) · [Repo](https://github.com/Fadhlialfarizi/jakarta-property-roi) |
-| **Rupiah SDR Observatory** | Cross-currency X̄ Control Chart study of 155 global currencies vs. IMF SDR across 61 months (Apr 2021 – Apr 2026). | [Live](https://fadhlialfarizi.github.io/rupiah-sdr-observatory/) · [Repo](https://github.com/Fadhlialfarizi/rupiah-sdr-observatory) |
+| **World Currency Monitor** | Daily 30-day FX forecasting (6 models, 60-origin rolling CV) and adaptive SPC across 150 currencies (523 business days). Only 37/136 active currencies (27.2%) beat a random walk (DM *p* < 0.05), making 96.0–97.7% Conformal 95% intervals the core practical gain. | [Live](https://fadhlialfarizi.github.io/world-currency-monitor/) · [Repo](https://github.com/Fadhlialfarizi/world-currency-monitor) |
+| **Jakarta Asset ROI** | Open-data spatial analysis and residential ROI calculator across 267 kelurahan in DKI Jakarta. NJOP 2026 shows strong spatial clustering (Moran's *I* = 0.647, *p* = 0.001; 27 high-high / 30 low-low LISA clusters), with 625 flood events across 120 kelurahan. | [Live](https://fadhlialfarizi.github.io/jakarta-property-roi/) · [Repo](https://github.com/Fadhlialfarizi/jakarta-property-roi) |
+| **Rupiah SDR Observatory** | Two-stage X̄ Control Chart comparing 155 global currencies vs. IMF SDR across 61 months (Apr 2021 – Apr 2026, *L* = 2). IDR breached UCL internally (Rp 23,757.34/SDR) and globally (*Z* = +2.52, #7/155) in 2026. Companion dashboard to Publication #1 below. | [Live](https://fadhlialfarizi.github.io/rupiah-sdr-observatory/) · [Repo](https://github.com/Fadhlialfarizi/rupiah-sdr-observatory) |
 
-### Publications & Research
+### Publications
 
-- **SNSA V / *BIAStatistics Special Issue*, Vol. 6 No. 2 (2026)** — *Analisis Performa Rupiah Terhadap Mata Uang Global Menggunakan X̄ Control Chart* ([Journal](https://biastatistics.statistics.unpad.ac.id/?journal=biastatistics-special-issue&page=article&op=view&path%5B%5D=365))
-- **Seminar Nasional Statistika XIV (2026)** — First-author paper on IDR/USD out-of-control signal detection via ARIMA(0,1,3) with Drift and residual I-Chart ([Repo](https://github.com/Fadhlialfarizi/idr-usd-arima-control-chart))
-- **Statistical Quality Control (2025)** — Co-authored 107-page applied textbook covering 5 non-manufacturing cases and 6 chapters (Unpad)
+1. **Analisis Performa Rupiah Terhadap Mata Uang Global Menggunakan X̄ Control Chart** *(2026)*  
+   *BIAStatistics Special Issue*, Vol. 6 No. 2 (pp. 63–70) · Seminar Nasional Statistika Aktuaria V · [Article](https://biastatistics.statistics.unpad.ac.id/?journal=biastatistics-special-issue&page=article&op=view&path%5B%5D=365)
+2. **Statistical Quality Control** *(2025)*  
+   Co-authored applied textbook (107 pages, 6 chapters) · Department of Statistics, Universitas Padjadjaran · [PDF](https://fadhlialfarizi.github.io/certificates/publications/statistical-quality-control.pdf)
+3. **Deteksi Sinyal Out-of-Control pada Peramalan Nilai Tukar Melalui Pendekatan ARIMA-Control Chart** *(2026)*  
+   First author (18 pages) · Seminar Nasional Statistika XIV · [PDF](https://fadhlialfarizi.github.io/certificates/publications/arima-control-chart-idr-usd-sns-xiv-2026.pdf) · [Code](https://github.com/Fadhlialfarizi/idr-usd-arima-control-chart)
 
 ### Tools
 
