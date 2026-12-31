@@ -1,18 +1,19 @@
-﻿# Muhamad Fadhli Alfarizi
+# Muhamad Fadhli Alfarizi
 
-Statistics undergraduate at Universitas Padjadjaran focusing on data analysis, time-series modeling, and statistical process control.
+Statistics undergraduate at Universitas Padjadjaran focusing on time-series forecasting, statistical process control, spatial analysis, and model reliability.
 
 [Portfolio](https://fadhlialfarizi.github.io/) · [LinkedIn](https://www.linkedin.com/in/fadhlialfarizi) · [Email](mailto:alfarizifadhli20@gmail.com)
 
 ---
 
-### Selected Projects
+### Projects
 
 | Project | Objective & Key Finding | Links |
 | :--- | :--- | :--- |
 | **World Currency Monitor** | Daily 30-day FX forecasting (6 models, 60-origin rolling CV) and adaptive SPC across 150 currencies (523 business days). Only 37/136 active currencies (27.2%) beat a random walk (DM *p* < 0.05), making 96.0–97.7% Conformal 95% intervals the core practical gain. | [Live](https://fadhlialfarizi.github.io/world-currency-monitor/) · [Repo](https://github.com/Fadhlialfarizi/world-currency-monitor) |
 | **Jakarta Asset ROI** | Open-data spatial analysis and residential ROI calculator across 267 kelurahan in DKI Jakarta. NJOP 2026 shows strong spatial clustering (Moran's *I* = 0.647, *p* = 0.001; 27 high-high / 30 low-low LISA clusters), with 625 flood events across 120 kelurahan. | [Live](https://fadhlialfarizi.github.io/jakarta-property-roi/) · [Repo](https://github.com/Fadhlialfarizi/jakarta-property-roi) |
 | **Rupiah SDR Observatory** | Two-stage X̄ Control Chart comparing 155 global currencies vs. IMF SDR across 61 months (Apr 2021 – Apr 2026, *L* = 2). IDR breached UCL internally (Rp 23,757.34/SDR) and globally (*Z* = +2.52, #7/155) in 2026. Companion dashboard to Publication #1 below. | [Live](https://fadhlialfarizi.github.io/rupiah-sdr-observatory/) · [Repo](https://github.com/Fadhlialfarizi/rupiah-sdr-observatory) |
+| **EuroSAT Land-Cover Audit** | Statistical audit of 27,000 Sentinel-2 RGB tiles (`n_test = 4,050`): RGB+GLCM baselines (LightGBM 88.73% Macro-F1) vs. ResNet18 (98.74%), Temperature Scaling (ECE 0.48% → 0.45%), Split Conformal (95.23% coverage at α = 0.05), stress tests, and Grad-CAM. | [Live](https://fadhlialfarizi.github.io/eurosat-landcover-audit/) · [Repo](https://github.com/Fadhlialfarizi/eurosat-landcover-audit) |
 
 ### Publications
 
@@ -25,4 +26,4 @@ Statistics undergraduate at Universitas Padjadjaran focusing on data analysis, t
 
 ### Tools
 
-`R` · `Python` · `SQL` · `Microsoft Excel` · `LaTeX` · `HTML / CSS / JS`
+`R` · `Python` · `PyTorch` · `SQL` · `Microsoft Excel` · `Power BI` · `LaTeX` · `HTML / CSS / JS`
