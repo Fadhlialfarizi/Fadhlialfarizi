@@ -23,7 +23,7 @@ Statistics undergraduate at Universitas Padjadjaran focusing on time-series fore
 2. **Statistical Quality Control** *(2025)*  
    Co-authored applied textbook (107 pages, 6 chapters) · Department of Statistics, Universitas Padjadjaran · [PDF](https://fadhlialfarizi.github.io/certificates/publications/statistical-quality-control.pdf)
 3. **Deteksi Sinyal Out-of-Control pada Peramalan Nilai Tukar Melalui Pendekatan ARIMA-Control Chart** *(2026)*  
-   First author (18 pages) · Seminar Nasional Statistika XIV · [PDF](https://fadhlialfarizi.github.io/certificates/publications/arima-control-chart-idr-usd-sns-xiv-2026.pdf) · [Code](https://github.com/Fadhlialfarizi/idr-usd-arima-control-chart)
+   First author (18 pages) · Seminar Nasional Statistika XIV · [PDF](https://fadhlialfarizi.github.io/certificates/publications/arima-control-chart-idr-usd-sns-xiv-2026.pdf) · [Code](https://github.com/Fadhlialfarizi/idr-usd-arima-control-chart) · [Dashboard](https://fadhlialfarizi.github.io/idr-usd-arima-control-chart/)
 
 ### Tools
 
